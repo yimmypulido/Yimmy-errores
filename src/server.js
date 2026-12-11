@@ -1,6 +1,6 @@
-import expres from 'expres';
+import express from 'express';
 import { connectDB } from './config/db.js';
-import productRoutes from './routes/product.routes';
+import productRoutes from './routes/product.routes.js';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
