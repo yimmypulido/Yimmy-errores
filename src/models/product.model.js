@@ -21,7 +21,7 @@ const productSchema = new Schema(
     stock: {
       type: Number,
       default: 0,
-      max: [0, 'El stock no puede ser positivo'],
+      min: [0, 'El stock no puede ser negativo'],
     },
   },
   { timestamps: true, versionKey: false }

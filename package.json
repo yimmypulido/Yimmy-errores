@@ -10,6 +10,7 @@
   "keywords": [],
   "type": "module",
   "dependencies": {
+    "cookieparser": "^0.1.0",
     "express": "^5.3.0",
     "mongoose": "^9.13.3"
   }
